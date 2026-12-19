@@ -5,12 +5,12 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .nxdk_zig = .{
-            .url = "git+https://github.com/zweiler2/nxdk_zig.git#fbde653cb18891f72f16698cc2722c0b835cdf56",
-            .hash = "nxdk_zig-0.0.1-BbFuWRYKCQD28vLfLfS6Vl1EdFyfwvp-yQuo71Inexvc",
+            .url = "git+https://github.com/zweiler2/nxdk_zig#59145ee44939806dfaa96996654740b183a2c163",
+            .hash = "nxdk_zig-0.0.1-BbFuWc8WCQCvjNGMO4m-3cldG6cHNhOpmDudF9e4aSLB",
         },
         .nxdk_pbgl = .{
-            .url = "git+https://github.com/zweiler2/nxdk-pbgl.git#fc6e06bcc830029d945c4f1b126f094077b53c09",
-            .hash = "N-V-__8AAKTPBADEnQOAilGorkz542ZfRxl4wRKoyduIA36g",
+            .url = "git+https://github.com/zweiler2/nxdk-pbgl.git#1094c93445099cc11ea340b8d63d75308dfbee70",
+            .hash = "N-V-__8AAO7lBAD38LYHKJicCaTaejKZGOh3dXWzBJrcKrZf",
         },
     },
     .paths = .{
